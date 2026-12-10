@@ -37,7 +37,7 @@ ui <- fluidPage(
   
   sidebarLayout(
     sidebarPanel(
-      selectInput("gender", "Gender", choices = c("male", "female")),
+      selectInput("gender", "Gender", choices = c("Male", "Female")),
       numericInput("age", "Age", value = 55, min = 1, max = 99),
       numericInput("bmi", "BMI", value = 30, min = 10, max = 60),
       numericInput("sbp", "Systolic BP (mmHg)", value = 140, min = 90, max = 200),
